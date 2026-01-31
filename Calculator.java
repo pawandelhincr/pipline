@@ -4,7 +4,7 @@ public class Calculator {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         while (true) {
-            System.out.println("\n=== Simple Calculator ===");
+            System.out.println("\n=== project Calculator ===");
             System.out.println("1) Add");
             System.out.println("2) Subtract");
             System.out.println("3) Multiply");
